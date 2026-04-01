@@ -1,0 +1,44 @@
+.table-container {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-heading {
+  font-size: 80px; /* Badi heading jaisi image mein hai */
+  margin: 0;
+  color: #333;
+}
+
+.sub-caption {
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.cheese-table {
+  border-collapse: collapse;
+  width: 900px;
+  border: 1px solid #777;
+}
+
+.cheese-table th, .cheese-table td {
+  border: 1px solid #777;
+  padding: 10px;
+  text-align: center;
+}
+
+.cheese-table th {
+  background-color: #f9f9f9;
+  font-size: 14px;
+}
+
+.cheese-name {
+  text-align: left;
+  font-weight: bold;
+  padding-left: 15px !important;
+  width: 120px;
+}
